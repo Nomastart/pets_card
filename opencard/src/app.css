@@ -1,0 +1,38 @@
+page {
+  height: 100%;
+}
+
+:root {
+  font-size: 16px !important;
+  --text-primary: #6b4a3e;
+  --text-secondary: rgba(107, 74, 62, 0.85);
+  --text-tertiary: rgba(107, 74, 62, 0.68);
+  --text-quaternary: rgba(107, 74, 62, 0.45);
+  --text-disabled: rgba(107, 74, 62, 0.3);
+  --text-inverse: #ffffff;
+  --line-primary: rgba(217, 138, 108, 0.55);
+  --line-default: rgba(217, 138, 108, 0.24);
+  --line-subtle: rgba(255, 255, 255, 0.72);
+  --bg-primary: rgba(255, 255, 255, 0.92);
+  --bg-default: rgba(255, 246, 236, 0.86);
+  --bg-subtle: rgba(255, 255, 255, 0.62);
+  --pet-caramel: #d98a6c;
+  --pet-peach: #f6c9c0;
+  --pet-cream-yellow: #f9e3b4;
+  --pet-mint: #cde6d0;
+  --status-warning: #e5a93c;
+  --status-success: #5ba877;
+  --status-info: #6d9dc5;
+  --status-error: #d86b6b;
+  --widget-bg: var(--bg-default);
+  --widget-border: var(--line-subtle);
+  --cta-bg: var(--pet-caramel);
+  --cta-fg: var(--text-inverse);
+  --space-sm: 4px;
+  --space-lg: 8px;
+  --space-xl: 12px;
+  --space-2xl: 16px;
+  --radius-lg: 10px;
+  --radius-xl: 14px;
+  --radius-full: 999px;
+}

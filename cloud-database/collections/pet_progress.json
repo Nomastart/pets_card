@@ -1,0 +1,8 @@
+[
+  {
+    "collection": "pet_progress",
+    "rule": {
+      "type": "only_creator_read_write"
+    }
+  }
+]

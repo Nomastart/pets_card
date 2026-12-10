@@ -1,0 +1,8 @@
+[
+  {
+    "collection": "pet_collection",
+    "rule": {
+      "type": "only_creator_read_write"
+    }
+  }
+]

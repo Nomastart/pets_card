@@ -1,0 +1,25 @@
+{
+  "AppID": "tt3f8b4936a1fac6f501",
+  "CardAppID": "tt1ff569488184e68922",
+  "PlanName": "萌宠领养签 - 每日心情测试与萌宠图鉴投放计划",
+  "TemplateType": 5,
+  "TemplateStyleType": 6,
+  "DataFetchMode": "dynamic",
+  "CardBackgroundUrl": "https://lf-aihub.douyinpic.com/obj/developer/card_7717209345557007119_ext/imagex-q75/ba4d5d6e7ad9.png",
+  "BgMusicUrl": "https://lf-aihub.douyinvod.com/obj/developer/card_7717209345557007119_ext/fa284989b4ad.mp3",
+  "BgmConfig": {
+    "auto_play": true,
+    "landing_behavior": "pause",
+    "bgm_ducking_volume": 0.2
+  },
+  "Button": "查看图鉴",
+  "RecommendReasonPrefix": "领养今日",
+  "RecommendReasonSuffix": "萌宠签",
+  "PrimaryColor": "#965e03",
+  "ContentInfoList": [
+    {
+      "PageIndex": "pages/index/index",
+      "PageURL": "https://m.zjbyte.net/share/douyin/?token=OUQxNUQ2OEZEQjJCNzZqdmRkbmxp&share_channel="
+    }
+  ]
+}

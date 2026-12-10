@@ -1,0 +1,20 @@
+[
+  {
+    "collection": "pet_collection",
+    "name": "idx_visitor_pet",
+    "keys": {
+      "visitorKey": 1,
+      "petId": 1
+    },
+    "unique": true
+  },
+  {
+    "collection": "pet_collection",
+    "name": "idx_visitor_first_got",
+    "keys": {
+      "visitorKey": 1,
+      "firstGotAt": 1
+    },
+    "unique": false
+  }
+]

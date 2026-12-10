@@ -1,0 +1,10 @@
+[
+  {
+    "collection": "pet_progress",
+    "name": "idx_visitor_key",
+    "keys": {
+      "visitorKey": 1
+    },
+    "unique": true
+  }
+]
